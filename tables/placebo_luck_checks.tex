@@ -1,0 +1,15 @@
+\begin{tabular}{lccc}
+\toprule
+Check & AI estimate & Benchmark & Inference \\
+\midrule
+Top-100 hit rate & 14.0\% & 9.5\% random & 1.46x, p$<$0.001 \\
+Top-100 names/day & 2.79 & 1.91 random & z=11.3 \\
+Mean VW return & 21.9 bps/day & 8.9 bps placebo median & p=0.0015 \\
+FF6 alpha over no-signal & 15.8 bps/day & 5.6 bps no-signal baseline & net 10.1; p=0.0125 \\
+Mean EW return & 18.3 bps/day & 8.1 bps placebo median & p$<$0.001 \\
+FF6 alpha & 15.8 bps/day & Fama-French + momentum & t=2.35 \\
+IPCA K=5 alpha & 22.5 bps/day & Characteristic-based expected returns & t=2.86 \\
+AP-tree leaves alpha & 14.5 bps/day & Tree-sorted characteristic buckets & t=2.11 \\
+Kelly all-theme alpha & 18.3 bps/day & 13 global anomaly themes & t=2.67 \\
+\bottomrule
+\end{tabular}
