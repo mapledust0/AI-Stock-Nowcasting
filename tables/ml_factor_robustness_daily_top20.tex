@@ -1,75 +1,61 @@
-\begin{minipage}{\textwidth}
-\centering
-\scriptsize
-\renewcommand{\arraystretch}{0.86}
-\textit{Panel A: IPCA latent-factor controls estimated on the full CRSP--Compustat stock sample}\\[-0.35em]
-\resizebox{\textwidth}{!}{%
-\begin{tabular}{lccccc}
+\begin{minipage}{\textwidth}\centering\scriptsize\renewcommand{\arraystretch}{0.86}
+\textit{Panel A: IPCA latent-factor controls estimated on the full CRSP--Compustat stock sample}\par\smallskip
+\begin{tabular*}{\textwidth}{@{\extracolsep{\fill}}lccccc}
 \toprule
- & (1) $K=1$ & (2) $K=2$ & (3) $K=3$ & (4) $K=4$ & (5) $K=5$ \\
+ & K=1 & K=2 & K=3 & K=4 & K=5 \\
 \midrule
-$\alpha$ & 0.141* & 0.146* & 0.164** & 0.197** & 0.225*** \\
-IPCA1 & 0.169** & 0.170** & 0.090 & 0.156 & 0.237** \\
-IPCA2 &  & -0.090 & -0.361 & -0.472 & -0.489 \\
-IPCA3 &  &  & 0.382 & 0.539** & -0.641*** \\
-IPCA4 &  &  &  & -0.458 & -0.402* \\
-IPCA5 &  &  &  &  & -0.675* \\
-\midrule
-Obs. & 219 & 219 & 219 & 219 & 219 \\
-Adj. $R^2$ & 0.021 & 0.017 & 0.027 & 0.055 & 0.070 \\
+$\alpha$ & 0.115 & 0.127* & 0.138* & 0.162** & 0.184** \\
+IPCA1 & 0.161** & 0.165** & 0.068 & 0.107 & 0.188 \\
+IPCA2 &  & -0.212 & -0.450 & -0.503* & -0.507* \\
+IPCA3 &  &  & 0.527 & 0.594*** & -0.664*** \\
+IPCA4 &  &  &  & -0.205 & -0.341 \\
+IPCA5 &  &  &  &  & -0.402 \\
+Obs. & 241 & 241 & 241 & 241 & 241 \\
+Adj. $R^2$ & 0.018 & 0.016 & 0.036 & 0.052 & 0.062 \\
 \bottomrule
-\end{tabular}%
-}
-
+\end{tabular*}
 \vspace{0.35em}
-\textit{Panel B: AP-tree characteristic-sorted factor controls}\\[-0.35em]
-\resizebox{0.78\textwidth}{!}{%
-\begin{tabular}{lcc}
+\textit{Panel B: AP-tree characteristic-sorted factor controls}\par\smallskip
+\begin{tabular*}{\textwidth}{@{\extracolsep{\fill}}lcc}
 \toprule
- & (1) AP1--AP8 leaf portfolios & (2) AP8--AP1 long-short \\
+ & AP1--AP8 leaf portfolios & AP8--AP1 long-short \\
 \midrule
-$\alpha$ & 0.145** & 0.163** \\
-AP1 & -0.034 &  \\
-AP2 & 0.235** &  \\
-AP3 & -0.332 &  \\
-AP4 & -0.022 &  \\
-AP5 & 0.180 &  \\
-AP6 & 0.240** &  \\
-AP7 & -0.075 &  \\
-AP8 & 0.062 &  \\
-AP8--AP1 &  & 0.056* \\
-\midrule
-Obs. & 219 & 219 \\
-Adj. $R^2$ & 0.047 & 0.006 \\
+$\alpha$ & 0.125* & 0.130* \\
+AP1 & -0.056 &  \\
+AP2 & 0.189 &  \\
+AP3 & -0.159 &  \\
+AP4 & -0.040 &  \\
+AP5 & 0.283* &  \\
+AP6 & 0.025 &  \\
+AP7 & -0.047 &  \\
+AP8 & 0.037 &  \\
+AP8-AP1 &  & 0.055* \\
+Obs. & 241 & 241 \\
+Adj. $R^2$ & 0.025 & 0.008 \\
 \bottomrule
-\end{tabular}%
-}
-
+\end{tabular*}
 \vspace{0.35em}
-\textit{Panel C: Kelly all-theme daily value-weighted-cap factor controls}\\[-0.35em]
-\resizebox{\textwidth}{!}{%
-\begin{tabular}{lcccccc}
+\textit{Panel C: Kelly all-theme daily value-weighted-cap factor controls}\par\smallskip
+\begin{tabular*}{\textwidth}{@{\extracolsep{\fill}}lcccccc}
 \toprule
- & (1) Alpha only & (2) Price/trading & (3) Style/risk & (4) Fundamentals & (5) Financing & (6) All themes \\
+ & Alpha only & Price/trading & Style/risk & Fundamentals & Financing & All themes \\
 \midrule
-$\alpha$ & 0.217*** & 0.208*** & 0.156** & 0.202*** & 0.190*** & 0.183*** \\
-Accruals &  &  &  &  & 0.452 & -0.523 \\
-Debt issuance &  &  &  &  & 1.449** & -1.602 \\
-Investment &  &  &  & -0.361 &  & 0.331 \\
-Low leverage &  &  & 0.429 &  &  & 0.328 \\
-Low risk &  &  & -0.462 &  &  & -0.543 \\
-Momentum &  & 0.049 &  &  &  & -0.022 \\
-Profit growth &  &  &  & -0.418 &  & 0.328 \\
-Profitability &  &  &  & -0.851*** &  & -0.611 \\
-Quality &  &  &  & 0.660* &  & 0.415 \\
-Seasonality &  & -2.041*** &  &  &  & -1.398 \\
-Short-term reversal &  & -0.431 &  &  &  & 0.299 \\
-Size &  &  & -0.314 &  &  & -0.345 \\
-Value &  &  & 0.284 &  &  & 0.340 \\
-\midrule
+$\alpha$ & 0.231*** & 0.221*** & 0.167** & 0.217*** & 0.203*** & 0.199*** \\
+accruals &  &  &  &  & 0.397 & -0.568 \\
+debt issuance &  &  &  &  & 1.467** & -1.365 \\
+investment &  &  &  & -0.564 &  & -0.133 \\
+low leverage &  &  & 0.346 &  &  & 0.066 \\
+low risk &  &  & -0.502 &  &  & -0.493 \\
+momentum &  & 0.042 &  &  &  & -0.064 \\
+profit growth &  &  &  & -0.610 &  & 0.144 \\
+profitability &  &  &  & -0.842*** &  & -0.746 \\
+quality &  &  &  & 0.592 &  & 0.421 \\
+seasonality &  & -2.116*** &  &  &  & -1.580 \\
+short term reversal &  & -0.487 &  &  &  & 0.195 \\
+size &  &  & -0.282 &  &  & -0.287 \\
+value &  &  & 0.255 &  &  & 0.295 \\
 Obs. & 180 & 180 & 180 & 180 & 180 & 180 \\
-Adj. $R^2$ & 0.000 & 0.041 & 0.083 & 0.058 & 0.023 & 0.059 \\
+Adj. $R^2$ & 0.000 & 0.046 & 0.084 & 0.063 & 0.022 & 0.062 \\
 \bottomrule
-\end{tabular}%
-}
+\end{tabular*}
 \end{minipage}

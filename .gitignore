@@ -1,0 +1,8 @@
+# Guard against OneDrive sync-conflict copies and OS clutter
+*-darcypu*
+*-DESKTOP-*
+*Mac Studio*
+* copy.*
+.DS_Store
+Thumbs.db
+desktop.ini

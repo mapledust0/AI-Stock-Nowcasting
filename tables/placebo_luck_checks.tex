@@ -1,15 +1,15 @@
-\begin{tabular}{lccc}
+\begin{tabular}{lrrr}
 \toprule
 Check & AI estimate & Benchmark & Inference \\
 \midrule
-Top-100 hit rate & 14.1\% & 9.5\% random & 1.47x, p$<$0.001 \\
-Top-100 names/day & 2.81 & 1.91 random & z=11.8 \\
-Mean VW return & 21.1 bps/day & 9.5 bps placebo median & p=0.0043 \\
-FF6 alpha over no-signal & 16.5 bps/day & 4.0 bps no-signal baseline & net 12.5; p=0.002 \\
-Mean EW return & 18.0 bps/day & 9.0 bps placebo median & p=0.0029 \\
-FF6 alpha & 16.5 bps/day & Fama-French + momentum & t=2.44 \\
-IPCA K=5 alpha & 22.5 bps/day & Characteristic-based expected returns & t=2.86 \\
-AP-tree leaves alpha & 14.5 bps/day & Tree-sorted characteristic buckets & t=2.11 \\
-Kelly all-theme alpha & 18.3 bps/day & 13 global anomaly themes & t=2.68 \\
+Top-100 hit rate & 14.9\% & 10.2\% random & HAC p=0.0000 \\
+Top-100 names/day & 2.98 & 2.05 random & HAC t=7.96 \\
+Mean VW return & 14.5 bp/day & 7.1 bp placebo median & p=0.0256 \\
+FF6 alpha over no-signal & 11.3 bp/day & 3.6 bp no-signal baseline & net 7.7; p=0.0235 \\
+Mean EW return & 11.6 bp/day & 7.5 bp placebo median & p=0.0664 \\
+FF6 alpha & 11.3 bp/day & Fama--French + momentum & t=1.82 \\
+IPCA K=5 alpha & 18.4 bp/day & Characteristic-based expected returns & t=2.31 \\
+AP-tree leaves alpha & 12.5 bp/day & Tree-sorted characteristic buckets & t=1.75 \\
+Kelly all-theme alpha & 19.9 bp/day & 13 global anomaly themes & t=2.76 \\
 \bottomrule
 \end{tabular}
